@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,35:241044,70:5421A8,100:8B5CF6&height=190&section=header&text=%F0%9F%9A%80%20GENERATIVE%20AI-POWERED%20JOB%20RECOMMENDER%20SYSTEM&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=62" width="100%" />
+
+[![GitHub](https://img.shields.io/badge/Author-Azam_Hussain-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azam-hussain-ml)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://azam-portfolio-pi.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azam-hussain-681695325/)
+
+</div>
+
+---
+
 # 🚀 Generative AI-Powered Job Recommender System
 
 An intelligent AI-powered career assistant that analyzes resumes, identifies skill gaps, generates personalized career roadmaps, and recommends relevant LinkedIn jobs based on a candidate's profile.
